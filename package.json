@@ -57,9 +57,9 @@
     "probe:models": "uv run --project apps/server python scripts/probe-models.py"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^22.0.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
     "@zteam/translator": "workspace:*",
     "fflate": "^0.8.3",
     "oxlint": "latest",
